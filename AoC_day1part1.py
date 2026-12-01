@@ -1,6 +1,6 @@
 import re
 
-INPUT_FILE = "large_input.txt"
+INPUT_FILE = "large_input_day1_2025.txt"
 
 with open(INPUT_FILE) as file:
   lines = [line.strip() for line in file if line.strip()]
